@@ -1,0 +1,92 @@
+/* Dark background for the entire footer */
+.footer {
+  background-color: #1a1a2e; /* A dark, deep blue-purple color */
+  color: #c4c4d1; /* A light, muted text color */
+  padding: 50px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Container for the main content to control layout */
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Styling for each column/section */
+.footer-section {
+  flex: 1;
+  min-width: 150px;
+  margin: 15px;
+}
+
+/* Section headings (Shop, Support, etc.) */
+.footer-section h2 {
+  color: #fff; /* White color for headings */
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Styling for the list of links */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #c4c4d1;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for links */
+.footer-section ul li a:hover {
+  color: #fff;
+}
+
+/* Social media icons section */
+.social-media .social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-media .social-icons a {
+  color: #fff; /* White color for icons */
+  font-size: 1.5em;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-media .social-icons a:hover {
+  transform: translateY(-3px); /* subtle lift effect on hover */
+  color: #c4c4d1;
+}
+
+/* Bottom copyright section */
+.footer-bottom {
+  border-top: 1px solid #333;
+  text-align: center;
+  padding-top: 20px;
+  margin-top: 40px;
+  color: #777; /* A slightly darker gray for the copyright text */
+}
+
+/* Optional: Make the entire footer more responsive for smaller screens */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-section {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+}
